@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+
+{% block title %}Apoio e Recursos - Ninho Azul{% endblock %}
+
+{% block content %}
+<section class="section-padding" style="padding-top: 150px;">
+    <div class="container">
+        <div class="section-header" data-reveal>
+            <h2>Como apoiar seu filho no dia a dia?</h2>
+            <p>Estratégias simples e eficazes para criar um ambiente favorável ao desenvolvimento neurodivergente.</p>
+        </div>
+        
+        <div class="apoio-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 40px;">
+            <div class="apoio-item glass-card" style="padding: 40px;" data-reveal>
+                <h3 style="margin-bottom: 20px; color: var(--primary);">Rotina e Previsibilidade</h3>
+                <p>Muitas crianças no espectro sentem-se seguras com rotinas estruturadas. Use quadros visuais para mostrar as atividades do dia.</p>
+            </div>
+            
+            <div class="apoio-item glass-card" style="padding: 40px;" data-reveal>
+                <h3 style="margin-bottom: 20px; color: var(--primary);">Comunicação Visual</h3>
+                <p>Desenhos, fotos e cartões PECS podem ajudar a criança a expressar suas necessidades quando a fala ainda não está presente.</p>
+            </div>
+            
+            <div class="apoio-item glass-card" style="padding: 40px;" data-reveal>
+                <h3 style="margin-bottom: 20px; color: var(--primary);">Interesses Focados</h3>
+                <p>Use os interesses profundos da criança (hiperfoco) como ponte para o aprendizado e socialização.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="newsletter-section section-padding" style="background: var(--bg-light);">
+    <div class="container" style="text-align: center;">
+        <div class="section-header" data-reveal>
+            <h2>Assine nossa newsletter</h2>
+            <p>Receba dicas práticas e atualizações sobre autismo e neurodiversidade.</p>
+        </div>
+        
+        <form class="glass-card" style="max-width: 600px; margin: 0 auto; padding: 40px; display: flex; gap: 15px;" data-reveal>
+            <input type="email" placeholder="Seu melhor e-mail" style="flex: 1; padding: 15px 20px; border-radius: 50px; border: 2px solid var(--primary-light); background: white; outline: none;">
+            <button type="submit" class="cta-button" style="border: none; cursor: pointer;">Assinar</button>
+        </form>
+    </div>
+</section>
+{% endblock %}

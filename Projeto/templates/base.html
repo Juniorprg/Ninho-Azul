@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Autismo Infantil - Guia Completo{% endblock %}</title>
+    <!-- SEO Tags -->
+    <meta name="description" content="Guia completo sobre autismo infantil para pais e cuidadores. Descubra sinais, diagnóstico e apoio para o neurodesenvolvimento da criança.">
+    <meta name="keywords" content="autismo infantil, tea, neurodivergência, desenvolvimento infantil, apoio autismo">
+    <!-- Favicon - Passarinho Azul -->
+    <!-- Favicon - Passarinho Azul -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%234ECDC4%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22><path d=%22M16 7c.5 0 .9-.3.9-.8V5.3c0-.4-.4-.8-.9-.8-.2 0-.4.1-.5.3l-1.3 2.5c-.1.2-.2.5-.2.7V10c0 .6.4 1 1 1h4c.6 0 1-.4 1-1V9c0-.6-.4-1-1-1h-2%22/><path d=%22M10 11H8c-2.2 0-4 1.8-4 4v1c0 1.1.9 2 2 2h8c2.2 0 4-1.8 4-4V7c0-1.1-.9-2-2-2h-3%22/><path d=%22M4 15a4 4 0 0 0 4 4h8a4 4 0 0 0 4-4%22/><path d=%22m14 19-2 2-2-2%22/></svg>">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <script src="https://kit.fontawesome.com/d2a8435882.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <header>
+        <nav id="navbar">
+            <div class="container nav-content">
+                <a href="/" class="nav-logo">Ninho<span>Azul</span></a>
+                <ul class="nav-links">
+                    <li><a href="/">Início</a></li>
+                    <li><a href="/info">Informações</a></li>
+                    <li><a href="/apoio">Apoio</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <a href="/apoio" class="cta-button">Falar conosco</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <div class="footer-logo">Ninho<span>Azul</span></div>
+                    <p style="color: #B2BEC3; margin-bottom: 20px;">Transformando o cuidado e a compreensão sobre o desenvolvimento infantil neurodivergente.</p>
+                    <div class="social-icons" style="display: flex; gap: 15px; font-size: 1.2rem;">
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Navegação</h4>
+                    <ul>
+                        <li><a href="/">Home</a></li>
+                        <li><a href="/info">Sinais precoces</a></li>
+                        <li><a href="/apoio">Dicas e práticas</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Apoio</h4>
+                    <ul>
+                        <li><a href="#">Comunidade</a></li>
+                        <li><a href="#">Especialistas</a></li>
+                        <li><a href="#">Mentoria</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Contato</h4>
+                    <ul>
+                        <li>atendimento@infantitea.com.br</li>
+                        <li>(11) 9999-9999</li>
+                        <li>São Paulo, SP</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Ninho Azul. Criado para conscientização e apoio ao autismo.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>

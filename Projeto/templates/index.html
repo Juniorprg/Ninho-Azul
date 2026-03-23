@@ -1,0 +1,97 @@
+{% extends "base.html" %}
+
+{% block title %}Ninho Azul - Guia sobre Autismo Infantil{% endblock %}
+
+{% block content %}
+<section class="hero">
+    <div class="hero-shape shape-1"></div>
+    <div class="hero-shape shape-2"></div>
+    <div class="container">
+        <div class="hero-content" data-reveal>
+            <span class="hero-tag">Apoio & Acolhimento</span>
+            <h1>Entendendo o <span>Autismo</span> na Primeira Infância</h1>
+            <p>Um guia completo para pais, educadores e cuidadores sobre o Transtorno do Espectro Autista (TEA). Transformando desafios em desenvolvimento.</p>
+            <div class="hero-buttons">
+                <a href="/info" class="cta-button">Ver Sinais Precoces</a>
+                <a href="/apoio" style="margin-left: 20px; color: var(--text-dark); font-weight: 600;">Saiba Mais &rarr;</a>
+            </div>
+        </div>
+        <div class="hero-image" data-reveal>
+            <img src="https://images.unsplash.com/photo-1594608661623-aa0bd3a69d98?auto=format&fit=crop&q=80&w=1200" alt="Criança brincando com blocos coloridos">
+        </div>
+    </div>
+</section>
+
+<section class="info-section section-padding">
+    <div class="container">
+        <div class="section-header" data-reveal>
+            <h2>Como podemos ajudar?</h2>
+            <p>O diagnóstico precoce e a compreensão correta são as chaves para um desenvolvimento saudável e feliz.</p>
+        </div>
+        
+        <div class="info-grid">
+            <div class="info-card glass-card" data-reveal>
+                <div class="icon-box"><i class="fa-solid fa-brain"></i></div>
+                <h3>Sinais de Alerta</h3>
+                <p>Identifique precocemente os comportamentos e padrões de desenvolvimento que podem indicar o TEA.</p>
+                <a href="/info" style="color: var(--primary); font-weight: 600; margin-top: 20px; display: inline-block;">Ler mais</a>
+            </div>
+            
+            <div class="info-card glass-card" data-reveal>
+                <div class="icon-box"><i class="fa-solid fa-puzzle-piece"></i></div>
+                <h3>Intervenção</h3>
+                <p>As melhores práticas e abordagens terapêuticas para estimular o aprendizado e a comunicação.</p>
+                <a href="/apoio" style="color: var(--primary); font-weight: 600; margin-top: 20px; display: inline-block;">Explorar</a>
+            </div>
+            
+            <div class="info-card glass-card" data-reveal>
+                <div class="icon-box"><i class="fa-solid fa-users"></i></div>
+                <h3>Comunidade</h3>
+                <p>Conecte-se com outros pais e especialistas para trocar experiências e suporte emocional.</p>
+                <a href="#" style="color: var(--primary); font-weight: 600; margin-top: 20px; display: inline-block;">Participar</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="history-section section-padding">
+    <div class="container">
+        <div class="history-grid">
+            <div class="history-images" data-reveal>
+                <div class="person-card glass-card">
+                    <img src="{{ url_for('static', filename='img/clovis.png') }}" alt="Clovis Martins de Oliveira Junior">
+                    <div class="person-info">
+                        <h4>Clovis Martins</h4>
+                        <p>Criador do Ninho Azul, 21 anos</p>
+                    </div>
+                </div>
+                <div class="person-card glass-card">
+                    <img src="{{ url_for('static', filename='img/flavio.png') }}" alt="Flavio Caires Oliveira">
+                    <div class="person-info">
+                        <h4>Flavio Caires</h4>
+                        <p>A inspiração por trás de tudo</p>
+                    </div>
+                </div>
+            </div>
+            <div class="history-text" data-reveal>
+                <span class="hero-tag">Nossa Missão</span>
+                <h3>Por Trás do Ninho: Uma Jornada de Amor</h3>
+                <p>Eu sou <strong>Clovis Martins de Oliveira Junior</strong>, tenho 21 anos e este site nasceu de uma vivência muito próxima e especial. O garotinho ao meu lado é o meu irmão, o <strong>Flavio Caires Oliveira</strong>.</p>
+                <p>O Flavio é uma criança autista, e ele é a nossa maior inspiração diária. Entender o seu mundo e as suas necessidades nos ensinou que cada pequeno progresso é uma grande vitória.</p>
+                <p>Nossa luta é para garantir que ele, e tantas outras crianças como ele, tenham o melhor estilo de vida possível. Acreditamos que com carinho, atenção constante e informação de qualidade, podemos construir um mundo muito mais acolhedor para a neurodiversidade.</p>
+                <div style="margin-top: 30px;">
+                    <a href="/apoio" class="cta-button">Ver Dicas Práticas</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="cta-section section-padding" style="background: var(--primary); color: white; text-align: center;">
+    <div class="container" data-reveal>
+        <h2 style="font-size: 3rem; margin-bottom: 20px;">Cada criança é única.</h2>
+        <p style="font-size: 1.25rem; opacity: 0.9; max-width: 800px; margin: 0 auto 40px;">No Ninho Azul, acreditamos que a informação é a maior ferramenta de inclusão e amor. Comece sua jornada conosco hoje.</p>
+        <a href="/apoio" class="cta-button" style="background: white; color: var(--primary); padding: 18px 45px;">Baixar Guia Gratuito</a>
+    </div>
+</section>
+{% endblock %}
